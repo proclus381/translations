@@ -19,6 +19,10 @@ G. W. F. Hegel, *Vorlesungen über Rechtsphilosophie 1818–1831*, ed. Karl-Hein
 
 Ilting's introduction and his section headings are not part of the transcript and are not included. Where a § has no heading in the transcript itself, its number stands in square brackets.
 
+## Licence
+
+The translation, its notes and the cover are released under [CC0 1.0](LICENSE): you may copy, change and share them for any purpose without asking. A mention of the source is welcome but not required. This does not cover Ilting's German edition.
+
 ## How it was made and checked
 
 The text was translated section by section with a fixed glossary. Every page was then compared with the German by a second AI instance that had not translated it, and the errors it found were corrected. When 20 pages were checked a second time, one more error of sense turned up beside the eight that the first check had found there. So expect some errors to remain, and check the German before you rely on a passage.
